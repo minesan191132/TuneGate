@@ -1,0 +1,17 @@
+$dark: #39346F;
+$secondary: #c1440e;
+$primary: #f58100;
+$warning: #fdb833;
+$light: #ffffff;
+$custom-linear-gradient: linear-gradient(to bottom,#39346F 0%, #17152D 10%);
+
+$font-family-base: 'Open Sans', sans-serif;
+
+@import 'bootstrap/scss/bootstrap';
+
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+.bg-custom-gradient {
+  background: $custom-linear-gradient !important;
+  color: white;
+}
